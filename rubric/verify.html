@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>回旋探针 · 离线复核</title>
+<style>
+*{box-sizing:border-box}body{max-width:930px;margin:0 auto;background:#f6f1e6;padding:24px 18px 50px;color:#14243a;font:16px/1.65 system-ui,sans-serif}h1{margin-bottom:5px;letter-spacing:-.04em}a{color:#1b506c}
+header{background:#15253d;color:#fff9e7;border-radius:16px;padding:16px 22px;margin:14px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}header strong{color:#6df5d5;font-size:25px}
+section{border:1.5px solid #14243a;border-radius:15px;padding:14px 18px;background:#fffbf1;margin:18px 0}
+p{margin:8px 0}label{font-weight:750}input{display:block;margin:10px 0;max-width:100%;font-size:15px}
+li{border-bottom:1px solid #14243a26;padding:6px 2px;font-size:15px}li::marker{color:#6c7181;font-family:monospace}
+b{color:#067660;margin-right:12px}.bad,.bad b{color:#ad341d}output{display:block;line-height:1.5;overflow-wrap:anywhere;font-weight:700}
+button{border:2px solid #13243a;border-radius:10px;padding:8px 14px;background:#ff7645;cursor:pointer;color:#10243b;font:700 15px system-ui}
+</style>
+<h1>回旋探针 · 离线复核</h1>
+<a href="../reference/index.html">打开游戏</a>　<a href="../input/sector.svg">关卡图</a>　<a href="expected.json">手算预期</a>
+<header><strong id="total">运行中</strong><button id="run">重新检查</button></header>
+<section>
+  <label for="file">核对训练场导出的 JSON</label>
+  <p>在训练场完整走完一组案例，再按「导出记录」。选取该文件或包内 training-390.json。选取 negative.json 可观察第 3 段重复计分如何被识别。文件只在本机读取。</p>
+  <input type="file" id="file" accept=".json,application/json">
+  <output id="outcome" role="status">尚未选择文件</output>
+</section>
+<p>下方检查实际运行交付的计分引擎。人工画面与操作检查请另按 checklist.md 复核。</p>
+<ol id="list"></ol>
+<script src="../input/mission.js"></script><script src="../reference/engine.js"></script><script src="verify.js"></script>
+</html>

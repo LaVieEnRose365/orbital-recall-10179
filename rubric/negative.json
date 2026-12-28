@@ -1,0 +1,88 @@
+{
+  "mode": "lab",
+  "caseIndex": 1,
+  "phase": "done",
+  "wave": 1,
+  "ticks": 0,
+  "paused": false,
+  "shots": 1,
+  "launches": 1,
+  "score": 4,
+  "covered": 1,
+  "missed": 0,
+  "ship": {
+    "x": 94,
+    "y": 270
+  },
+  "probe": null,
+  "steps": 5,
+  "segments": [
+    {
+      "leg": "out",
+      "from": 30,
+      "to": 140,
+      "score": 1
+    },
+    {
+      "leg": "out",
+      "from": 140,
+      "to": 140,
+      "score": 1
+    },
+    {
+      "leg": "out",
+      "from": 140,
+      "to": 140,
+      "score": 2
+    },
+    {
+      "leg": "out",
+      "from": 140,
+      "to": 220,
+      "score": 2
+    },
+    {
+      "leg": "back",
+      "from": 220,
+      "to": 30,
+      "score": 4
+    }
+  ],
+  "hits": [
+    {
+      "wave": 1,
+      "shot": 1,
+      "id": "T",
+      "leg": "out",
+      "delta": 1,
+      "score": 1,
+      "t": 0.9273,
+      "x": 140,
+      "y": 0
+    },
+    {
+      "wave": 1,
+      "shot": 1,
+      "id": "T",
+      "leg": "out",
+      "delta": 1,
+      "score": 2,
+      "t": 2,
+      "x": 140,
+      "y": 0
+    },
+    {
+      "wave": 1,
+      "shot": 1,
+      "id": "T",
+      "leg": "back",
+      "delta": 2,
+      "score": 4,
+      "t": 4.3789,
+      "x": 140,
+      "y": 0
+    }
+  ],
+  "waves": [],
+  "note": "故意写错的对照样例，靶心第二次停留重复加分。"
+}
