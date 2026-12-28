@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-28T09:42:38.619Z",
+  "browser": "Chrome 156.0.8078.80",
+  "offline": true,
+  "views": [
+    {
+      "width": 1280,
+      "height": 820,
+      "cases": [
+        {
+          "name": "高速穿靶",
+          "scores": [
+            1,
+            3
+          ],
+          "positions": [
+            220,
+            30
+          ],
+          "parts": [
+            1,
+            3
+          ]
+        },
+        {
+          "name": "靶心停留",
+          "scores": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "positions": [
+            140,
+            140,
+            140,
+            220,
+            30
+          ],
+          "parts": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "name": "同程复扫",
+          "scores": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "positions": [
+            220,
+            139,
+            141,
+            220,
+            30
+          ],
+          "parts": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "name": "一步折返",
+          "scores": [
+            3
+          ],
+          "positions": [
+            30
+          ],
+          "parts": [
+            1,
+            3
+          ]
+        }
+      ],
+      "live": [
+        [
+          6,
+          2
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          18,
+          6
+        ]
+      ],
+      "timing": "real time",
+      "layout": {
+        "width": 1280,
+        "screen": 820,
+        "docWidth": 1280,
+        "docHeight": 820,
+        "clipped": [],
+        "icons": true,
+        "controls": 1011,
+        "rotated": false
+      },
+      "freeze": {
+        "paused": true,
+        "ticks": 176,
+        "score": 1,
+        "unchangedFrame": true,
+        "unchangedSnapshot": true,
+        "shotCount": 1
+      },
+      "final": {
+        "launches": 9,
+        "score": 28,
+        "missed": 10,
+        "unique": 9,
+        "waves": [
+          {
+            "wave": 1,
+            "missed": [],
+            "score": 18,
+            "covered": 6
+          },
+          {
+            "wave": 2,
+            "missed": [
+              "A",
+              "B",
+              "D",
+              "E",
+              "F"
+            ],
+            "score": 4,
+            "covered": 1
+          },
+          {
+            "wave": 3,
+            "missed": [
+              "A",
+              "B",
+              "E",
+              "F",
+              "G"
+            ],
+            "score": 6,
+            "covered": 2
+          }
+        ]
+      },
+      "restartClean": true,
+      "movedTo": 341.5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cases": [
+        {
+          "name": "高速穿靶",
+          "scores": [
+            1,
+            3
+          ],
+          "positions": [
+            220,
+            30
+          ],
+          "parts": [
+            1,
+            3
+          ]
+        },
+        {
+          "name": "靶心停留",
+          "scores": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "positions": [
+            140,
+            140,
+            140,
+            220,
+            30
+          ],
+          "parts": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "name": "同程复扫",
+          "scores": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ],
+          "positions": [
+            220,
+            139,
+            141,
+            220,
+            30
+          ],
+          "parts": [
+            1,
+            1,
+            1,
+            1,
+            3
+          ]
+        },
+        {
+          "name": "一步折返",
+          "scores": [
+            3
+          ],
+          "positions": [
+            30
+          ],
+          "parts": [
+            1,
+            3
+          ]
+        }
+      ],
+      "live": [
+        [
+          6,
+          2
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          18,
+          6
+        ]
+      ],
+      "timing": "real time",
+      "layout": {
+        "width": 390,
+        "screen": 844,
+        "docWidth": 390,
+        "docHeight": 844,
+        "clipped": [],
+        "icons": true,
+        "controls": 362,
+        "rotated": true
+      },
+      "freeze": {
+        "paused": true,
+        "ticks": 178,
+        "score": 1,
+        "unchangedFrame": true,
+        "unchangedSnapshot": true,
+        "shotCount": 1
+      },
+      "final": {
+        "launches": 9,
+        "score": 28,
+        "missed": 10,
+        "unique": 9,
+        "waves": [
+          {
+            "wave": 1,
+            "missed": [],
+            "score": 18,
+            "covered": 6
+          },
+          {
+            "wave": 2,
+            "missed": [
+              "A",
+              "B",
+              "D",
+              "E",
+              "F"
+            ],
+            "score": 4,
+            "covered": 1
+          },
+          {
+            "wave": 3,
+            "missed": [
+              "A",
+              "B",
+              "E",
+              "F",
+              "G"
+            ],
+            "score": 6,
+            "covered": 2
+          }
+        ]
+      },
+      "restartClean": true,
+      "movedTo": 336
+    }
+  ],
+  "external": [],
+  "errors": [],
+  "layout": [
+    {
+      "width": 320,
+      "screen": 640,
+      "docWidth": 320,
+      "docHeight": 640,
+      "clipped": [],
+      "icons": true,
+      "controls": 269,
+      "rotated": true,
+      "trainingHeight": 640
+    },
+    {
+      "width": 340,
+      "screen": 667,
+      "docWidth": 340,
+      "docHeight": 667,
+      "clipped": [],
+      "icons": true,
+      "controls": 274,
+      "rotated": true,
+      "trainingHeight": 667
+    },
+    {
+      "width": 375,
+      "screen": 812,
+      "docWidth": 375,
+      "docHeight": 812,
+      "clipped": [],
+      "icons": true,
+      "controls": 347,
+      "rotated": true,
+      "trainingHeight": 812
+    },
+    {
+      "width": 390,
+      "screen": 844,
+      "docWidth": 390,
+      "docHeight": 844,
+      "clipped": [],
+      "icons": true,
+      "controls": 362,
+      "rotated": true,
+      "trainingHeight": 844
+    },
+    {
+      "width": 430,
+      "screen": 932,
+      "docWidth": 430,
+      "docHeight": 932,
+      "clipped": [],
+      "icons": true,
+      "controls": 402,
+      "rotated": true,
+      "trainingHeight": 932
+    },
+    {
+      "width": 600,
+      "screen": 1000,
+      "docWidth": 600,
+      "docHeight": 1000,
+      "clipped": [],
+      "icons": true,
+      "controls": 461,
+      "rotated": true,
+      "trainingHeight": 1000
+    },
+    {
+      "width": 740,
+      "screen": 800,
+      "docWidth": 740,
+      "docHeight": 800,
+      "clipped": [],
+      "icons": true,
+      "controls": 706,
+      "rotated": false,
+      "trainingHeight": 800
+    },
+    {
+      "width": 768,
+      "screen": 1024,
+      "docWidth": 768,
+      "docHeight": 1024,
+      "clipped": [],
+      "icons": true,
+      "controls": 706,
+      "rotated": false,
+      "trainingHeight": 1024
+    },
+    {
+      "width": 844,
+      "screen": 390,
+      "docWidth": 844,
+      "docHeight": 390,
+      "clipped": [],
+      "icons": true,
+      "controls": 429,
+      "rotated": false,
+      "trainingHeight": 390
+    },
+    {
+      "width": 1024,
+      "screen": 768,
+      "docWidth": 1024,
+      "docHeight": 768,
+      "clipped": [],
+      "icons": true,
+      "controls": 918,
+      "rotated": false,
+      "trainingHeight": 768
+    },
+    {
+      "width": 1280,
+      "screen": 720,
+      "docWidth": 1280,
+      "docHeight": 720,
+      "clipped": [],
+      "icons": true,
+      "controls": 833,
+      "rotated": false,
+      "trainingHeight": 720
+    },
+    {
+      "width": 1280,
+      "screen": 850,
+      "docWidth": 1280,
+      "docHeight": 850,
+      "clipped": [],
+      "icons": true,
+      "controls": 1064,
+      "rotated": false,
+      "trainingHeight": 850
+    },
+    {
+      "width": 1440,
+      "screen": 900,
+      "docWidth": 1440,
+      "docHeight": 900,
+      "clipped": [],
+      "icons": true,
+      "controls": 1153,
+      "rotated": false,
+      "trainingHeight": 900
+    },
+    {
+      "width": 1920,
+      "screen": 1080,
+      "docWidth": 1920,
+      "docHeight": 1080,
+      "clipped": [],
+      "icons": true,
+      "controls": 1174,
+      "rotated": false,
+      "trainingHeight": 1080
+    }
+  ]
+}

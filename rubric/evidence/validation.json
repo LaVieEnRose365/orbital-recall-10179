@@ -1,0 +1,44 @@
+{
+  "browser": "156.0.8078.80",
+  "tested": [
+    {
+      "width": 1280,
+      "total": 42,
+      "failed": 0,
+      "readback": [
+        {
+          "file": "evidence/training-1280.json",
+          "result": "通过 · 航段、得分、命中明细与回收状态一致"
+        },
+        {
+          "file": "negative.json",
+          "result": "未通过 · 记录 1，第 3 段应为 1 分，实得 2 分"
+        },
+        {
+          "file": "evidence/training-390.json",
+          "result": "通过 · 航段、得分、命中明细与回收状态一致"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "total": 42,
+      "failed": 0,
+      "readback": [
+        {
+          "file": "evidence/training-1280.json",
+          "result": "通过 · 航段、得分、命中明细与回收状态一致"
+        },
+        {
+          "file": "negative.json",
+          "result": "未通过 · 记录 1，第 3 段应为 1 分，实得 2 分"
+        },
+        {
+          "file": "evidence/training-390.json",
+          "result": "通过 · 航段、得分、命中明细与回收状态一致"
+        }
+      ]
+    }
+  ],
+  "issues": []
+}

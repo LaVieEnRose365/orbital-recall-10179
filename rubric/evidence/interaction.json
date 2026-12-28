@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "width": 1280,
+      "helpFrozen": true,
+      "labReturnScore": 6,
+      "labReset": true,
+      "pauseRestart": true,
+      "pointer": "mouse",
+      "dockedAt": 365,
+      "outHits": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "width": 390,
+      "helpFrozen": true,
+      "labReturnScore": 6,
+      "labReset": true,
+      "pauseRestart": true,
+      "pointer": "touch",
+      "dockedAt": 365,
+      "outHits": [
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "errors": []
+}

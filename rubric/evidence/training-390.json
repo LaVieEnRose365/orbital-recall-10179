@@ -1,0 +1,270 @@
+[
+  {
+    "mode": "lab",
+    "caseIndex": 0,
+    "phase": "done",
+    "wave": 1,
+    "ticks": 0,
+    "paused": false,
+    "shots": 1,
+    "launches": 1,
+    "score": 3,
+    "covered": 1,
+    "missed": 0,
+    "ship": {
+      "x": 94,
+      "y": 270
+    },
+    "probe": null,
+    "steps": 2,
+    "segments": [
+      {
+        "leg": "out",
+        "from": 30,
+        "to": 220,
+        "score": 1
+      },
+      {
+        "leg": "back",
+        "from": 220,
+        "to": 30,
+        "score": 3
+      }
+    ],
+    "hits": [
+      {
+        "wave": 1,
+        "shot": 1,
+        "id": "T",
+        "leg": "out",
+        "delta": 1,
+        "score": 1,
+        "t": 0.5368,
+        "x": 140,
+        "y": 0
+      },
+      {
+        "wave": 1,
+        "shot": 1,
+        "id": "T",
+        "leg": "back",
+        "delta": 2,
+        "score": 3,
+        "t": 1.3789,
+        "x": 140,
+        "y": 0
+      }
+    ],
+    "waves": []
+  },
+  {
+    "mode": "lab",
+    "caseIndex": 1,
+    "phase": "done",
+    "wave": 1,
+    "ticks": 0,
+    "paused": false,
+    "shots": 1,
+    "launches": 1,
+    "score": 3,
+    "covered": 1,
+    "missed": 0,
+    "ship": {
+      "x": 94,
+      "y": 270
+    },
+    "probe": null,
+    "steps": 5,
+    "segments": [
+      {
+        "leg": "out",
+        "from": 30,
+        "to": 140,
+        "score": 1
+      },
+      {
+        "leg": "out",
+        "from": 140,
+        "to": 140,
+        "score": 1
+      },
+      {
+        "leg": "out",
+        "from": 140,
+        "to": 140,
+        "score": 1
+      },
+      {
+        "leg": "out",
+        "from": 140,
+        "to": 220,
+        "score": 1
+      },
+      {
+        "leg": "back",
+        "from": 220,
+        "to": 30,
+        "score": 3
+      }
+    ],
+    "hits": [
+      {
+        "wave": 1,
+        "shot": 1,
+        "id": "T",
+        "leg": "out",
+        "delta": 1,
+        "score": 1,
+        "t": 0.9273,
+        "x": 140,
+        "y": 0
+      },
+      {
+        "wave": 1,
+        "shot": 1,
+        "id": "T",
+        "leg": "back",
+        "delta": 2,
+        "score": 3,
+        "t": 4.3789,
+        "x": 140,
+        "y": 0
+      }
+    ],
+    "waves": []
+  },
+  {
+    "mode": "lab",
+    "caseIndex": 2,
+    "phase": "done",
+    "wave": 1,
+    "ticks": 0,
+    "paused": false,
+    "shots": 1,
+    "launches": 1,
+    "score": 3,
+    "covered": 1,
+    "missed": 0,
+    "ship": {
+      "x": 94,
+      "y": 270
+    },
+    "probe": null,
+    "steps": 5,
+    "segments": [
+      {
+        "leg": "out",
+        "from": 30,
+        "to": 220,
+        "score": 1
+      },
+      {
+        "leg": "out",
+        "from": 220,
+        "to": 139,
+        "score": 1
+      },
+      {
+        "leg": "out",
+        "from": 139,
+        "to": 141,
+        "score": 1
+      },
+      {
+        "leg": "out",
+        "from": 141,
+        "to": 220,
+        "score": 1
+      },
+      {
+        "leg": "back",
+        "from": 220,
+        "to": 30,
+        "score": 3
+      }
+    ],
+    "hits": [
+      {
+        "wave": 1,
+        "shot": 1,
+        "id": "T",
+        "leg": "out",
+        "delta": 1,
+        "score": 1,
+        "t": 0.5368,
+        "x": 140,
+        "y": 0
+      },
+      {
+        "wave": 1,
+        "shot": 1,
+        "id": "T",
+        "leg": "back",
+        "delta": 2,
+        "score": 3,
+        "t": 4.3789,
+        "x": 140,
+        "y": 0
+      }
+    ],
+    "waves": []
+  },
+  {
+    "mode": "lab",
+    "caseIndex": 3,
+    "phase": "done",
+    "wave": 1,
+    "ticks": 0,
+    "paused": false,
+    "shots": 1,
+    "launches": 1,
+    "score": 3,
+    "covered": 1,
+    "missed": 0,
+    "ship": {
+      "x": 94,
+      "y": 270
+    },
+    "probe": null,
+    "steps": 1,
+    "segments": [
+      {
+        "leg": "out",
+        "from": 30,
+        "to": 220,
+        "score": 1
+      },
+      {
+        "leg": "back",
+        "from": 220,
+        "to": 30,
+        "score": 3
+      }
+    ],
+    "hits": [
+      {
+        "wave": 1,
+        "shot": 1,
+        "id": "T",
+        "leg": "out",
+        "delta": 1,
+        "score": 1,
+        "t": 0.2684,
+        "x": 140,
+        "y": 0
+      },
+      {
+        "wave": 1,
+        "shot": 1,
+        "id": "T",
+        "leg": "back",
+        "delta": 2,
+        "score": 3,
+        "t": 0.6895,
+        "x": 140,
+        "y": 0
+      }
+    ],
+    "waves": []
+  }
+]

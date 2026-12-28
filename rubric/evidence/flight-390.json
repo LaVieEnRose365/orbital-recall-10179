@@ -1,0 +1,252 @@
+{
+  "mode": "game",
+  "caseIndex": null,
+  "phase": "done",
+  "wave": 3,
+  "ticks": 770,
+  "paused": false,
+  "shots": 3,
+  "launches": 9,
+  "score": 28,
+  "covered": 2,
+  "missed": 10,
+  "ship": {
+    "x": 94,
+    "y": 270
+  },
+  "probe": null,
+  "steps": 0,
+  "segments": [],
+  "hits": [
+    {
+      "wave": 1,
+      "shot": 1,
+      "id": "C",
+      "leg": "out",
+      "delta": 1,
+      "score": 1,
+      "t": 1.3164,
+      "x": 407,
+      "y": 270
+    },
+    {
+      "wave": 1,
+      "shot": 1,
+      "id": "D",
+      "leg": "out",
+      "delta": 1,
+      "score": 2,
+      "t": 1.7855,
+      "x": 756,
+      "y": 270
+    },
+    {
+      "wave": 1,
+      "shot": 1,
+      "id": "D",
+      "leg": "back",
+      "delta": 2,
+      "score": 4,
+      "t": 2.1081,
+      "x": 756,
+      "y": 270
+    },
+    {
+      "wave": 1,
+      "shot": 1,
+      "id": "C",
+      "leg": "back",
+      "delta": 2,
+      "score": 6,
+      "t": 2.5772,
+      "x": 407,
+      "y": 270
+    },
+    {
+      "wave": 1,
+      "shot": 2,
+      "id": "A",
+      "leg": "out",
+      "delta": 1,
+      "score": 7,
+      "t": 3.3533,
+      "x": 326,
+      "y": 184
+    },
+    {
+      "wave": 1,
+      "shot": 2,
+      "id": "B",
+      "leg": "out",
+      "delta": 1,
+      "score": 8,
+      "t": 3.6973,
+      "x": 566,
+      "y": 95
+    },
+    {
+      "wave": 1,
+      "shot": 2,
+      "id": "B",
+      "leg": "back",
+      "delta": 2,
+      "score": 10,
+      "t": 3.8442,
+      "x": 566,
+      "y": 95
+    },
+    {
+      "wave": 1,
+      "shot": 2,
+      "id": "A",
+      "leg": "back",
+      "delta": 2,
+      "score": 12,
+      "t": 4.1883,
+      "x": 326,
+      "y": 184
+    },
+    {
+      "wave": 1,
+      "shot": 3,
+      "id": "E",
+      "leg": "out",
+      "delta": 1,
+      "score": 13,
+      "t": 4.8581,
+      "x": 306,
+      "y": 349
+    },
+    {
+      "wave": 1,
+      "shot": 3,
+      "id": "F",
+      "leg": "out",
+      "delta": 1,
+      "score": 14,
+      "t": 5.2656,
+      "x": 590,
+      "y": 455
+    },
+    {
+      "wave": 1,
+      "shot": 3,
+      "id": "F",
+      "leg": "back",
+      "delta": 2,
+      "score": 16,
+      "t": 5.3378,
+      "x": 590,
+      "y": 455
+    },
+    {
+      "wave": 1,
+      "shot": 3,
+      "id": "E",
+      "leg": "back",
+      "delta": 2,
+      "score": 18,
+      "t": 5.7422,
+      "x": 306,
+      "y": 349
+    },
+    {
+      "wave": 2,
+      "shot": 4,
+      "id": "C",
+      "leg": "back",
+      "delta": 2,
+      "score": 20,
+      "t": 1.6343,
+      "x": 458,
+      "y": 264.7719
+    },
+    {
+      "wave": 2,
+      "shot": 5,
+      "id": "C",
+      "leg": "back",
+      "delta": 2,
+      "score": 22,
+      "t": 3.7538,
+      "x": 458,
+      "y": 258.0838
+    },
+    {
+      "wave": 3,
+      "shot": 7,
+      "id": "D",
+      "leg": "back",
+      "delta": 2,
+      "score": 24,
+      "t": 1.4567,
+      "x": 605,
+      "y": 280.1562
+    },
+    {
+      "wave": 3,
+      "shot": 8,
+      "id": "C",
+      "leg": "out",
+      "delta": 1,
+      "score": 25,
+      "t": 2.5073,
+      "x": 354,
+      "y": 276.5901
+    },
+    {
+      "wave": 3,
+      "shot": 8,
+      "id": "C",
+      "leg": "back",
+      "delta": 2,
+      "score": 27,
+      "t": 3.9104,
+      "x": 354,
+      "y": 263.8681
+    },
+    {
+      "wave": 3,
+      "shot": 9,
+      "id": "D",
+      "leg": "out",
+      "delta": 1,
+      "score": 28,
+      "t": 4.959,
+      "x": 605,
+      "y": 267.5756
+    }
+  ],
+  "waves": [
+    {
+      "wave": 1,
+      "missed": [],
+      "score": 18,
+      "covered": 6
+    },
+    {
+      "wave": 2,
+      "missed": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "score": 4,
+      "covered": 1
+    },
+    {
+      "wave": 3,
+      "missed": [
+        "A",
+        "B",
+        "E",
+        "F",
+        "G"
+      ],
+      "score": 6,
+      "covered": 2
+    }
+  ]
+}
