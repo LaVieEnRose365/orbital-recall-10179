@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>回旋探针 · Orbital Recall</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="../input/mission.js" defer></script>
+  <script src="engine.js" defer></script>
+  <script src="art.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="i-cross" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></symbol>
+  <symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5v14M17 5v14" stroke-width="5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4v16l13-8z" fill="currentColor"/></symbol>
+  <symbol id="i-again" viewBox="0 0 24 24"><path d="M5 8a8.5 8.5 0 1 1-1 7M4 3v6h6"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><path d="M7 8c0-6 10-6 10 0 0 4-5 3-5 7"/><circle cx="12" cy="19.5" r=".8" fill="currentColor"/></symbol>
+  <symbol id="i-launch" viewBox="0 0 24 24"><path d="M3 19 10 3h4l7 16-9-5z" stroke-width="1.8" fill="currentColor" transform="rotate(45 12 12)"/></symbol>
+  <symbol id="i-X" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M5 9h.5M10 9h.5M15 9h.5M19 9h.3M5 12h.5M10 12h.5M15 12h.5M19 12h.3M8 15h8" stroke-width="1.65"/></symbol>
+</svg>
+<main id="console">
+  <header>
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 74 57" aria-hidden="true">
+        <g stroke="#152338" stroke-linejoin="round"><circle cx="35" cy="29" r="23" fill="#ff6437" stroke-width="3.3"/>
+        <path d="m13 28 34-15-6 12-17 9z" stroke="none" fill="#ff9459"/>
+        <path d="M5 44c6-4 18-8 30-16L48 13l18-3-9 16-15 3C26 40 13 46 5 44Z" fill="#fff6dc" stroke-width="3"/>
+        <path d="m47 24 17-13-7 14-11 1Z" fill="#152338" stroke-width="1.6"/>
+        <path d="M28 9 25 2l-2 7-7 2 7 2 2 7 3-7 7-2Z" fill="#ffdb58" stroke-width="1.8"/></g>
+      </svg>
+      <h1>回旋探针</h1>
+      <span class="latin" aria-hidden="true">ORBITAL<br>RECALL</span>
+    </div>
+    <nav aria-label="操作">
+      <button id="mode" title="进入训练场"><svg><use href="#i-cross"/></svg><span>训练场</span></button>
+      <button id="sound" class="round" title="开启音效" aria-label="开启音效" aria-pressed="false"><svg><use href="#i-muted"/></svg></button>
+      <button id="pause" class="round" title="暂停 (P)" aria-label="暂停" aria-pressed="false"><svg><use href="#i-pause"/></svg></button>
+      <button id="help" class="round" aria-label="玩法说明" title="玩法说明"><svg><use href="#i-help"/></svg></button>
+    </nav>
+  </header>
+  <section class="stage" id="stage" aria-label="回旋探针游戏区">
+    <canvas width="1920" height="1080" tabindex="0" id="field" aria-label="射击区域，方向键瞄准，空格发射，去程中按方向键改变接应位置，P 暂停。">需要支持 Canvas 的浏览器。</canvas>
+    <div class="hud left" id="wavePanel"><span class="flag">WAVE</span><b id="wave">01</b><span class="of">/ 03</span><i></i><span id="sector">晨曦星带</span></div>
+    <div class="hud left" id="labPanel" hidden><span class="flag">LAB</span><strong>单靶训练</strong></div>
+    <div class="hud right" aria-label="当前得分"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#ffcf50" stroke="#fff2a5" stroke-width="1.9" stroke-linejoin="round" d="m16 2 4.5 9.1L31 13l-7.5 7.2L25 30l-9-4.5L7 30l1.5-9.8L1 13l10.5-1.9Z"/></svg><b id="score">0000</b></div>
+    <div id="status" class="status" role="status">探针就绪</div>
+    <div id="labStats" hidden></div>
+    <div id="cover" hidden>
+      <div class="box">
+        <div id="overline">PAUSE</div><h2 id="headline">飞行暂停</h2>
+        <p id="summary"></p>
+        <div id="results"></div>
+        <div class="actions"><button id="proceed" class="accent">继续飞行</button><button id="restart">整局重开</button></div>
+        <button class="text" id="save"><svg><use href="#i-export"/></svg>导出记录</button>
+      </div>
+    </div>
+  </section>
+  <section id="deck" aria-label="战况及发射控制">
+    <div class="count" aria-label="剩余发射次数"><div class="ammo" id="ammo" aria-hidden="true"></div><div><span class="tiny">剩余发射</span><b id="left">3</b> <small>/ 3</small></div></div>
+    <div class="count" aria-label="本波已命中不同标靶数"><svg class="bull"><use href="#i-cross"/></svg><div><span class="tiny">本波命中</span><b id="coverage">0</b> <small id="total">/ 6</small></div></div>
+    <div class="legend"><span><i></i>去程 <b>+1</b></span><span><i></i>回程 <b>+2</b></span></div>
+    <button id="fire" class="accent"><svg><use href="#i-launch"/></svg><span>发射探针</span><kbd>空格</kbd></button>
+  </section>
+  <section id="training" aria-label="训练场控制" hidden>
+    <label><span>训练案例</span><select id="case" aria-label="训练案例"></select></label>
+    <div class="readout" id="steps"></div>
+    <button id="resetLab" class="round" title="重置训练" aria-label="重置训练"><svg><use href="#i-again"/></svg></button>
+    <button id="step" class="accent">下一步</button>
+  </section>
+  <footer>
+    <span id="hint"><svg><use href="#i-mouse"/></svg><span id="mouse">移动瞄准，点击发射</span><span class="keys"><svg><use href="#i-key"/></svg>方向键瞄准，空格发射</span></span>
+    <button class="text" id="export" title="导出本局 JSON"><svg><use href="#i-export"/></svg>导出记录</button>
+  </footer>
+  <div class="sr" aria-live="polite" id="live"></div>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+  <div class="dialogHead"><h2 id="guideTitle">飞行手册</h2><button id="close" class="round" aria-label="关闭说明"><svg><use href="#i-X"/></svg></button></div>
+  <ol id="tips"></ol>
+  <p class="keynotes">方向键瞄准或接应 · 空格发射 · P 暂停 · Esc 返回<br>触屏轻触发射，也可按住拖动瞄准后松开发射。飞出后再次拖动可调节接应位置。</p>
+  <p>在训练场可单步复核计分，离开时会恢复原局。按「导出记录」可保存当前模式的 JSON。音效默认关闭。</p>
+  <button class="accent" id="ack">知道了</button>
+</dialog>
+<noscript>请启用 JavaScript 并重新打开本地文件。</noscript>
+</body>
+</html>
