@@ -1,0 +1,583 @@
+{
+  "题目": "回旋探针的两程得分",
+  "说明": "制作中使用 Codex 辅助设计、编写与复测。许可范围与生效条件见 RIGHTS.md。",
+  "文件数": 48,
+  "files": [
+    {
+      "path": "README.md",
+      "source": "本题自制或本地生成",
+      "method": "按本题玩法、入口和需求编号编写的使用说明",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "RIGHTS.md",
+      "source": "本题自制或本地生成",
+      "method": "针对本题制作过程与可授权用途编写的说明",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "source": "本题自制或本地生成",
+      "method": "由本包其余文件的原始字节生成的 SHA-256 清单",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "brief/01-commission.md",
+      "source": "本题自制或本地生成",
+      "method": "原创模拟展台游戏委托和基础玩法",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "brief/02-feedback.md",
+      "source": "本题自制或本地生成",
+      "method": "针对穿靶、去重和接应逻辑设计的模拟试玩反馈",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "brief/03-spec.md",
+      "source": "本题自制或本地生成",
+      "method": "按本题要求拟定的最终数值、导出与提交规范",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "distinctness.md",
+      "source": "本题自制或本地生成",
+      "method": "对本题输入、算法及失败用例进行的独立性分析",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "input/README.md",
+      "source": "本题自制或本地生成",
+      "method": "本题输入字段、操作标尺和明细约定",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "input/mission.js",
+      "source": "本题自制或本地生成",
+      "method": "本题自拟的三组坐标、运动参数、教程与训练路径的静态脚本",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "input/mission.json",
+      "source": "本题自制或本地生成",
+      "method": "导出自本题静态关卡对象的可编辑数据原件，已核对两份相等",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "input/sector.svg",
+      "source": "本题自制或本地生成",
+      "method": "用 SVG 路径、坐标与自绘图元编制的关卡及造型设计稿",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "reference/art.js",
+      "source": "本题自制或本地生成",
+      "method": "用基础图元、带种子的星云噪声和程序绘图生成星域与飞行物",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "reference/engine.js",
+      "source": "本题自制或本地生成",
+      "method": "独立编写的相对运动、航段分割、去重和三波结算逻辑",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "reference/game.js",
+      "source": "本题自制或本地生成",
+      "method": "自编输入、回放、转向显示、合成动作音效与 JSON 导出代码",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "reference/index.html",
+      "source": "本题自制或本地生成",
+      "method": "为本题编写的 HTML 结构、矢量品牌标识与操作按钮图标",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "reference/style.css",
+      "source": "本题自制或本地生成",
+      "method": "本题自编的屏幕适配、文字排版与状态样式",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/bounds.cjs",
+      "source": "本题自制或本地生成",
+      "method": "自编固定种子对照程序，使用 Node 内置模块，无外部依赖",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/checklist.md",
+      "source": "本题自制或本地生成",
+      "method": "按十项需求撰写的视觉、功能、定量和完整性判据",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/back-1280.png",
+      "source": "本题自制或本地生成",
+      "method": "在 1280 像素视口运行本题本地网页，直接截取回程画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/back-390.png",
+      "source": "本题自制或本地生成",
+      "method": "在 390 像素视口运行本题本地网页，直接截取回程画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/boundaries.json",
+      "source": "本题自制或本地生成",
+      "method": "运行本题 bounds.cjs 所列相对运动和路径对照测试的结果",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/dwell-1280.png",
+      "source": "本题自制或本地生成",
+      "method": "在 1280 像素视口运行本题本地网页，直接截取训练停留画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/dwell-390.png",
+      "source": "本题自制或本地生成",
+      "method": "在 390 像素视口运行本题本地网页，直接截取训练停留画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/final-1280.png",
+      "source": "本题自制或本地生成",
+      "method": "在 1280 像素视口运行本题本地网页，直接截取结算画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/final-390.png",
+      "source": "本题自制或本地生成",
+      "method": "在 390 像素视口运行本题本地网页，直接截取结算画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/flight-1280.json",
+      "source": "本题自制或本地生成",
+      "method": "1280 像素视口下本题完整三波结束时导出的原始记录",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/flight-390.json",
+      "source": "本题自制或本地生成",
+      "method": "390 像素视口下本题完整三波结束时导出的原始记录",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/interaction.json",
+      "source": "本题自制或本地生成",
+      "method": "本题网页的鼠标、模拟触控、说明页冻结及模式切换实测记录",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/negative-1280.png",
+      "source": "本题自制或本地生成",
+      "method": "在 1280 像素视口运行本题本地网页，直接截取反例识别画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/negative-390.png",
+      "source": "本题自制或本地生成",
+      "method": "在 390 像素视口运行本题本地网页，直接截取反例识别画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/observed.json",
+      "source": "本题自制或本地生成",
+      "method": "离线浏览器实测的游戏状态、视口尺寸与操作核验记录",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/out-1280.png",
+      "source": "本题自制或本地生成",
+      "method": "在 1280 像素视口运行本题本地网页，直接截取去程画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/out-390.png",
+      "source": "本题自制或本地生成",
+      "method": "在 390 像素视口运行本题本地网页，直接截取去程画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/pause-1280.png",
+      "source": "本题自制或本地生成",
+      "method": "在 1280 像素视口运行本题本地网页，直接截取暂停画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/pause-390.png",
+      "source": "本题自制或本地生成",
+      "method": "在 390 像素视口运行本题本地网页，直接截取暂停画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/start-1280.png",
+      "source": "本题自制或本地生成",
+      "method": "在 1280 像素视口运行本题本地网页，直接截取开场画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/start-390.png",
+      "source": "本题自制或本地生成",
+      "method": "在 390 像素视口运行本题本地网页，直接截取开场画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/training-1280.json",
+      "source": "本题自制或本地生成",
+      "method": "1280 像素视口下游戏导出的四组训练原始记录，按案例编号排列",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/training-1280.png",
+      "source": "本题自制或本地生成",
+      "method": "在 1280 像素视口运行本题本地网页，直接截取训练回收画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/training-390.json",
+      "source": "本题自制或本地生成",
+      "method": "390 像素视口下游戏导出的四组训练原始记录，按案例编号排列",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/training-390.png",
+      "source": "本题自制或本地生成",
+      "method": "在 390 像素视口运行本题本地网页，直接截取训练回收画面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/evidence/validation.json",
+      "source": "本题自制或本地生成",
+      "method": "离线运行本题复核页并导入三份测试文件的实际检查结果",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/expected.json",
+      "source": "本题自制或本地生成",
+      "method": "按射线、碰撞区间和分值独立计算的预期值",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/negative.json",
+      "source": "本题自制或本地生成",
+      "method": "从本题靶心停留记录构造的故意重复计分反例",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/results.md",
+      "source": "本题自制或本地生成",
+      "method": "根据本机双视口运行和边界测试整理的核验说明",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/verify.html",
+      "source": "本题自制或本地生成",
+      "method": "本题专用离线复核页和本地文件选择界面",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "rubric/verify.js",
+      "source": "本题自制或本地生成",
+      "method": "独立编写的 42 项浏览器检查与训练记录核对逻辑",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    },
+    {
+      "path": "sources.json",
+      "source": "本题自制或本地生成",
+      "method": "按本包分发文件逐项生成的来源记录，包含清单自身",
+      "license": "RIGHTS.md",
+      "permitted_uses": [
+        "AI 模型训练",
+        "评测与验证",
+        "改写与加工",
+        "数据集构建"
+      ]
+    }
+  ]
+}
